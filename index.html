@@ -7,14 +7,14 @@
 <meta name="description" content="Portfolio of Anushka Todi, Art Director & Illustrator. New portfolio launching shortly.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg: #0e0e11;
-    --text: #f2f2f5;
-    --muted: #8d8d99;
-    --line: #26262e;
-    --accent: #9b8cff;
+    --bg: #ff9a1f;
+    --text: #2a1100;
+    --muted: #6b3000;
+    --line: rgba(42,17,0,0.35);
+    --accent: #2a1100;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html, body { height: 100%; }
@@ -26,28 +26,20 @@
     align-items: center;
     justify-content: center;
     padding: 24px;
-    background-image: radial-gradient(60% 50% at 50% 0%, rgba(155,140,255,0.12), transparent 70%);
+    background-image: radial-gradient(60% 50% at 50% 0%, rgba(255,236,120,0.6), transparent 70%);
   }
   main { width: 100%; max-width: 560px; text-align: center; }
-  .tag {
-    display: inline-block;
-    font-size: 12px;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: var(--accent);
-    border: 1px solid var(--line);
-    border-radius: 999px;
-    padding: 6px 14px;
-    margin-bottom: 28px;
-  }
   h1 {
-    font-size: clamp(2.2rem, 7vw, 3.6rem);
-    font-weight: 600;
-    letter-spacing: -0.02em;
-    line-height: 1.05;
+    font-family: "Fraunces", Georgia, serif;
+    font-size: clamp(2.6rem, 9vw, 4.6rem);
+    font-weight: 500;
+    letter-spacing: -0.03em;
+    line-height: 1;
   }
   .role {
-    margin-top: 12px;
+    font-family: "Fraunces", Georgia, serif;
+    font-style: italic;
+    margin-top: 16px;
     font-size: clamp(1rem, 3vw, 1.2rem);
     color: var(--muted);
     font-weight: 400;
@@ -59,6 +51,7 @@
     color: var(--text);
     opacity: 0.85;
   }
+  .note.pw { margin-top: 32px; font-size: 0.95rem; color: var(--muted); opacity: 1; }
   .contact {
     margin-top: 36px;
     display: flex;
@@ -78,7 +71,7 @@
     cursor: pointer;
     transition: border-color .2s, background .2s;
   }
-  .contact a:hover, .contact button:hover { border-color: var(--accent); background: rgba(155,140,255,0.08); }
+  .contact a:hover, .contact button:hover { border-color: var(--accent); background: rgba(255,255,255,0.35); }
   .links {
     margin-top: 28px;
     display: flex;
@@ -98,10 +91,9 @@
 </head>
 <body>
   <main>
-    <span class="tag">Portfolio updating</span>
     <h1>Anushka Todi</h1>
     <p class="role">Art Director &amp; Illustrator</p>
-    <p class="note">New portfolio launching shortly. Currently updating selected works.</p>
+    <p class="note pw">This portfolio is password protected. Please reach out for the password.</p>
 
     <div class="contact">
       <a href="mailto:anushkatodi11@gmail.com">anushkatodi11@gmail.com</a>
